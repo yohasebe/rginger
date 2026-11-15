@@ -1,5 +1,7 @@
 # RGinger
 
+> **This project is no longer maintained and the gem no longer works.** RGinger relied on an unofficial Ginger endpoint, which now returns no results, so `RGinger::Parser#correct` fails. Ginger does not offer a public API to switch to. The repository is archived and kept for reference only. The gem stays on RubyGems so that existing installs do not break.
+
 RGinger takes an English sentence and gives correction and rephrasing suggestions for it using Ginger proofreading API. It can be used both as a Ruby library and a command line application.
 
 **IMPORTANT**<br />
